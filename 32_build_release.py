@@ -78,6 +78,8 @@ def main():
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     REL.mkdir(exist_ok=True)
     for p in sorted(ROOT.glob("*.py")):
+        if re.match(r"^3[3-6]_", p.name):   # manuscript-production scripts (author metadata, declarations): never released
+            continue
         copy(p, REL / p.name)
     for n in TOP_FILES:
         if (ROOT / n).exists():

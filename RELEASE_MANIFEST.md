@@ -1,6 +1,6 @@
 # Release manifest
 
-131 files, 13.9 MB. Built by `32_build_release.py`.
+132 files, 13.9 MB. Built by `32_build_release.py`.
 
 ## Left out on purpose
 
@@ -63,7 +63,8 @@
 | 29_appendix_figA1.py | 6760 | 15db2f8758e941ef... |
 | 30_data_figs.py | 7949 | e15eed8b204d62f8... |
 | 31_check_figure_refs.py | 5650 | 1a1ec73d376b1bd7... |
-| 32_build_release.py | 9558 | 71541406e2c8a59d... |
+| 32_build_release.py | 9703 | 20281806f73eeae5... |
+| 37_check_phase_term.py | 1903 | 1db686bd4a833544... |
 | BANDWIDTH_CHECK.md | 2429 | 8eaead0cca5c59d1... |
 | CITATION.cff | 992 | bc3e9079af928508... |
 | common.py | 4024 | 4595a8cdc1e5723e... |
@@ -157,7 +158,7 @@
 | PHASE_CLAIMS.md | 6772 | 8a79ac0660ecc7f2... |
 | PHASE_SWITCH.md | 1722 | 1fb47f03ce9437ab... |
 | QUERY_SPEC.md | 4323 | ff41a6d700e23b59... |
-| README.md | 7511 | eef9bfc46b71aa42... |
+| README.md | 7684 | 18777e511aada486... |
 | requirements.txt | 219 | 57841815afc04afd... |
 | RISE_TEST.md | 8916 | 20dbf35f21359c4c... |
 | SIGNED_DEVIATION.md | 2578 | 41ecddb6eb6e00a2... |

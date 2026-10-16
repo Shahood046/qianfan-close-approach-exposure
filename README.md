@@ -51,6 +51,7 @@ The numeric prefix gives the order; each script's docstring states its prerequis
 | `25`, `26`, `27`, `28`, `29`, `30` (figure scripts) | figures (table below); they draw from the tables the scripts above save | all |
 | `31_check_figure_refs.py` | checks that every figure reference in the manuscript resolves | |
 | `32_build_release.py` | assembles the release tree in `release/` and checks it | |
+| `37_check_phase_term.py` | fit of the once-per-revolution term between the equation-of-centre phase and SGP4's mean argument of latitude on 2026-09-22 (Section 5.4) | 5 |
 
 ## Figures
 
