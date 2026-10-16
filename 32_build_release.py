@@ -36,7 +36,7 @@ OUT_PATTERNS = ["fig[0-9]*.png", "figA1_*.png",
                 "episodes.csv", "episodes_dailyA.csv", "fig8_picks.csv",
                 "final_pair_table.csv", "final_planes.csv", "geometry_snapshot_offsets.csv", "geometry_snapshots.csv", "ideal_vs_observed_pairs.csv",
                 "model_vs_sgp4_pairs.csv", "per_angle_*.csv", "per_margin*.csv", "per_quarter*.csv", "phase_migrations.csv", "phase_turning_points.csv",
-                "residual_summary.csv", "satellite_summary*.csv", "sensitivity.csv"]
+                "residual_summary.csv", "satellite_summary*.csv", "sensitivity.csv", "threshold_sensitivity.csv"]
 EXCLUDED = [
     (".env", "credentials"),
     ("data/", "Space-Track element sets and pickles built from them (Space-Track terms)"),

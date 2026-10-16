@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or these derived tables, please cite the paper and this repository."
 title: "Analysis code and derived tables for: Phase errors and close-approach exposure in the Qianfan constellation"
 type: software
-version: "0.9-pre-release"
-date-released: "2026-09-28"
+version: "1.0"
+date-released: "2026-10-16"
 authors:
   - family-names: "Sajid"
     given-names: "Shahood"

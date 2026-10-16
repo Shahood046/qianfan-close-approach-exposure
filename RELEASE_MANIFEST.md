@@ -1,6 +1,6 @@
 # Release manifest
 
-132 files, 13.9 MB. Built by `32_build_release.py`.
+134 files, 13.9 MB. Built by `32_build_release.py`.
 
 ## Left out on purpose
 
@@ -63,10 +63,11 @@
 | 29_appendix_figA1.py | 6760 | 15db2f8758e941ef... |
 | 30_data_figs.py | 7949 | e15eed8b204d62f8... |
 | 31_check_figure_refs.py | 5650 | 1a1ec73d376b1bd7... |
-| 32_build_release.py | 9703 | 20281806f73eeae5... |
+| 32_build_release.py | 9732 | 0461a3ca9abec2bc... |
 | 37_check_phase_term.py | 1903 | 1db686bd4a833544... |
+| 38_threshold_sensitivity.py | 2008 | dd52ab453b64748b... |
 | BANDWIDTH_CHECK.md | 2429 | 8eaead0cca5c59d1... |
-| CITATION.cff | 992 | bc3e9079af928508... |
+| CITATION.cff | 980 | 0aacec2915051dd3... |
 | common.py | 4024 | 4595a8cdc1e5723e... |
 | COUNTERFACTUAL.md | 3074 | 333a9d110931150a... |
 | DATA_CLAIMS.md | 3702 | 95a1817ad14cea5c... |
@@ -155,10 +156,11 @@
 | out/superseded/fig_phase_trajectories.png | 66575 | 4b925b56f219d7e9... |
 | out/superseded/README.md | 1285 | 83b2443d2d254f64... |
 | out/superseded/residuals_vs_age.png | 118918 | 5d888d0e2f51ea29... |
+| out/threshold_sensitivity.csv | 611 | 466a80da333ed9d0... |
 | PHASE_CLAIMS.md | 6772 | 8a79ac0660ecc7f2... |
 | PHASE_SWITCH.md | 1722 | 1fb47f03ce9437ab... |
 | QUERY_SPEC.md | 4323 | ff41a6d700e23b59... |
-| README.md | 7684 | 18777e511aada486... |
+| README.md | 7868 | 09908e7077889c16... |
 | requirements.txt | 219 | 57841815afc04afd... |
 | RISE_TEST.md | 8916 | 20dbf35f21359c4c... |
 | SIGNED_DEVIATION.md | 2578 | 41ecddb6eb6e00a2... |
