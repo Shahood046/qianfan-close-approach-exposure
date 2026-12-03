@@ -53,6 +53,9 @@ The numeric prefix gives the order; each script's docstring states its prerequis
 | `32_build_release.py` | assembles the release tree in `release/` and checks it | |
 | `37_check_phase_term.py` | fit of the once-per-revolution term between the equation-of-centre phase and SGP4's mean argument of latitude on 2026-09-22 (Section 5.4) | 5 |
 | `38_threshold_sensitivity.py` | sensitivity of the concentration, the attributable share and the rate ratios to the event threshold (Table 14; `out/threshold_sensitivity.csv`) | 8 |
+| `39_monitoring_checks.py` | screening checks: class baseline, out-of-sample cutoff, ROC AUC (`MONITORING_CHECKS.md`) | 7 |
+| `41_oneweb_fetch.py`, `42_oneweb_analysis.py` | OneWeb comparison: download (2026 epochs) and the same analysis over 2026-04-01 to 2026-09-22 (`ONEWEB_COMPARISON.md`, `out/oneweb_*.csv`) | 10 |
+| `43_review_checks.py` | dependence intervals (30/60-day blocks, launch-pair clusters), screening within reach, Qianfan vs OneWeb per pair-window, satellite-day and pass (`REVIEW_CHECKS.md`) | 7, 10 |
 
 ## Figures
 
@@ -69,6 +72,7 @@ The numeric prefix gives the order; each script's docstring states its prerequis
 | 9 margin population and event concentration | `out/fig9_concentration.png` | `26_fig9_panels.py` |
 | 10 counterfactual | `out/fig10_counterfactual.png` | `23_counterfactual.py` |
 | 11 recurring episodes | `out/fig11_episodes_timeline.png` | `24_episodes_time.py` |
+| 12 Qianfan and OneWeb compared (manuscript Fig. 11) | `out/fig12_oneweb_comparison.png` | `42_oneweb_analysis.py` |
 | A1 phase variable and crossing projection (appendix) | `out/figA1_appendix_projection.png` | `29_appendix_figA1.py` |
 
 The figure scripts read the saved result tables (`out/*.csv`) or, for Figs. 9 to 11, the pair-window table `data/pair_windows_daily.pkl.gz` built by

@@ -72,7 +72,7 @@ def fig4(T):
     bx.add_patch(Arc((0, 0), 0.9, 0.9, theta1=-np.degrees(g), theta2=np.degrees(g), color=INK2, lw=1))
     bx.text(0.50, 0.0, "\u03b3", fontsize=11, color=INK2, va="center")
     bx.text(0, -0.72, "Two satellites reach the crossing of their planes with an\narc offset \u0394\u03c6 and a radial offset \u0394r:\n"
-            "d \u2248 \u221a[(r \u0394\u03c6 cos(\u03b3/2))\u00b2 + \u0394r\u00b2]   (Section 5.1)\n\nSchematic, not to scale (\u03b3 exaggerated).",
+            "d \u2248 \u221a[(r \u0394\u03c6 cos(\u03b3/2))\u00b2 + \u0394r\u00b2]\n\nSchematic, not to scale (\u03b3 exaggerated).",
             ha="center", va="top", fontsize=8.2, color=INK)
     bx.set_xlim(-1.2, 1.2); bx.set_ylim(-1.55, 0.8)
     bx.set_title("(b) Crossing geometry", fontsize=10, color=INK, loc="left")
@@ -91,9 +91,10 @@ def fig4(T):
         cx.text(55, y - 0.62, f"grid offset at the crossing: median {off:.2f}\u00b0", ha="right", fontsize=8, color=INK2)
     cx.set_xlim(-16, 58); cx.set_ylim(-0.9, 2.8)
     cx.set_title("(c) Slot grids at a crossing (10\u00b0 spacing)", fontsize=10, color=INK, loc="left")
-    cx.text(21, -0.55,"Offsets are the end-of-record medians of Section 4.5 (Table 6).\nWhether occupied slots coincide or interleave also\ndepends on slot occupancy (Section 4.5).",
+    cx.text(21, -0.55,"Offsets are the end-of-record medians (Table 6).\nWhether occupied slots coincide or interleave also\ndepends on slot occupancy.",
             ha="center", va="top", fontsize=7.8, color=INK2)
     fig.savefig(OUT / "fig4_geometry.png", dpi=200, facecolor=SURFACE, bbox_inches="tight")
+    fig.savefig(OUT / "fig4_geometry.pdf", facecolor=SURFACE, bbox_inches="tight")
 
 
 def fig5(C, S):

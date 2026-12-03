@@ -82,7 +82,7 @@ def main():
     a2.set_yscale("log"); a2.set_ylim(0.004, 1000)
     a2.set_ylabel("Events per 1,000 pair-windows", color=INK2, fontsize=9)
     a2.set_xticks(x); a2.set_xticklabels(labels, fontsize=7.5, rotation=40, ha="right"); a2.minorticks_off(); a1.minorticks_off()
-    a2.set_xlabel("Nominal margin at the window centre (km); Table 10 bins, unequal widths", color=INK2, fontsize=8.5)
+    a2.set_xlabel("Nominal margin at the window centre (km); bins of unequal width", color=INK2, fontsize=8.5)
     a2.set_xlim(-0.6, len(T) - 0.4)
 
     # (b) concentration
@@ -111,6 +111,7 @@ def main():
     b.set_title("(b) Concentration of sub-10 km events", fontsize=10, color=INK, loc="left")
 
     fig.savefig(OUT / "fig9_concentration.png", dpi=200, facecolor=SURFACE, bbox_inches="tight")
+    fig.savefig(OUT / "fig9_concentration.pdf", facecolor=SURFACE, bbox_inches="tight")
     lines = ["# Figure 9 numbers (26_fig9_panels.py)", "",
              f"Primary pair-windows {len(G):,}; events {int(G['obs10'].sum())}; overall rate {overall:.3f} per 1,000.", "",
              "Panel (a) values are Table 10 (MARGIN_TABLE.md). Panel (b): "

@@ -29,14 +29,14 @@ REL = ROOT / "release"
 TOP_FILES = ["README.md", "QUERY_SPEC.md", "LICENSE", "LICENSE-DATA.md", "CITATION.cff", "requirements.txt", ".gitignore",
              "BANDWIDTH_CHECK.md", "COUNTERFACTUAL.md", "DATA_CLAIMS.md", "EPISODES_TIME.md", "GEOMETRY_CLAIMS.md", "LOCKED_CLAIMS.md",
              "MARGIN_TABLE.md", "PHASE_CLAIMS.md", "PHASE_SWITCH.md", "RISE_TEST.md", "SIGNED_DEVIATION.md",
-             "FIG123_NUMBERS.md", "FIG456_NUMBERS.md", "FIG7_MODEL.md", "FIG8_TRAJECTORIES.md", "FIG9_PANELS.md"]
+             "FIG123_NUMBERS.md", "FIG456_NUMBERS.md", "FIG7_MODEL.md", "FIG8_TRAJECTORIES.md", "FIG9_PANELS.md", "MONITORING_CHECKS.md", "ONEWEB_COMPARISON.md", "REVIEW_CHECKS.md"]
 OUT_PATTERNS = ["fig[0-9]*.png", "figA1_*.png",
                 "arrival_sensitivity.csv", "cadence.csv", "coherence_scan.csv", "crossing_model_pairs.csv",
                 "encounter_pairs_3d.csv", "encounter_pairs_14d.csv", "encounter_pairs_daily.csv", "encounter_pairs_dailyA.csv", "encounter_pairs_dailyB.csv",
                 "episodes.csv", "episodes_dailyA.csv", "fig8_picks.csv",
                 "final_pair_table.csv", "final_planes.csv", "geometry_snapshot_offsets.csv", "geometry_snapshots.csv", "ideal_vs_observed_pairs.csv",
                 "model_vs_sgp4_pairs.csv", "per_angle_*.csv", "per_margin*.csv", "per_quarter*.csv", "phase_migrations.csv", "phase_turning_points.csv",
-                "residual_summary.csv", "satellite_summary*.csv", "sensitivity.csv", "threshold_sensitivity.csv"]
+                "residual_summary.csv", "satellite_summary*.csv", "sensitivity.csv", "threshold_sensitivity.csv", "oneweb_*.csv"]
 EXCLUDED = [
     (".env", "credentials"),
     ("data/", "Space-Track element sets and pickles built from them (Space-Track terms)"),
@@ -78,7 +78,7 @@ def main():
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     REL.mkdir(exist_ok=True)
     for p in sorted(ROOT.glob("*.py")):
-        if re.match(r"^3[3-6]_", p.name):   # manuscript-production scripts (author metadata, declarations): never released
+        if re.match(r"^(3[3-6]|40)_", p.name):   # manuscript-production scripts (author metadata, declarations): never released
             continue
         copy(p, REL / p.name)
     for n in TOP_FILES:

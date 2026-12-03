@@ -50,9 +50,9 @@ def flow(ax):
         ax.text(x, 15, txt, ha="center", va="center", fontsize=7.6, color=INK)
     for x in xc[:-1]:
         ax.annotate("", xy=(x + 13.6, 15), xytext=(x + 10.4, 15), arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.1))
-    ax.text(0, -3.5, "Slot error ε = ū minus the nearest slot of the plane's 10° grid (measured in SGP4's mean argument of latitude, Sections 4.2, 5.4). "
-            "The nominal margin is the same expression\nwith each satellite's phase moved onto its slot (Section 4.6). The mean phase is used because a difference in ū maps linearly onto a "
-            "difference in arrival time at the crossing (Section 5.4).", fontsize=7.6, color=INK2, va="center")
+    ax.text(0, -3.5, "Slot error ε = ū minus the nearest slot of the plane's 10° grid (measured in SGP4's mean argument of latitude). "
+            "The nominal margin is the same expression\nwith each satellite's phase moved onto its slot. The mean phase is used because a difference in ū maps linearly onto a "
+            "difference in arrival time at the crossing.", fontsize=7.6, color=INK2, va="center")
     ax.set_title("(c) Chain used throughout the paper", fontsize=10, color=INK, loc="left")
 
 
@@ -99,11 +99,12 @@ def main():
     b.add_patch(Arc((0, 0), 0.75, 0.75, theta1=-np.degrees(g), theta2=np.degrees(g), color=INK2, lw=1))
     b.text(0.42, 0.0, "γ", fontsize=11, color=INK2, va="center")
     b.text(0, -1.02, "Satellite 2 reaches the crossing a time τ after satellite 1 (τ ≈ Δφ/n, so vτ ≈ rΔφ).\n"
-           "For equal speeds the closest approach is at the midpoint in time.\nThe radial offset Δr is perpendicular to both paths\nand adds in quadrature (Section 5.1).\n"
+           "For equal speeds the closest approach is at the midpoint in time.\nThe radial offset Δr is perpendicular to both paths\nand adds in quadrature.\n"
            "Drawn for γ = 41° (plane step k = 2); not to scale.", ha="center", va="top", fontsize=8.2, color=INK)
     b.set_xlim(-1.3, 1.3); b.set_ylim(-1.75, 0.85)
     b.set_title("(b) Closest approach at a plane crossing", fontsize=10, color=INK, loc="left")
     fig.savefig(OUT / "figA1_appendix_projection.png", dpi=200, facecolor=SURFACE, bbox_inches="tight")
+    fig.savefig(OUT / "figA1_appendix_projection.pdf", facecolor=SURFACE, bbox_inches="tight")
     print("written", OUT / "figA1_appendix_projection.png")
 
 

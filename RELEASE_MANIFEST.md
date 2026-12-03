@@ -1,6 +1,6 @@
 # Release manifest
 
-134 files, 13.9 MB. Built by `32_build_release.py`.
+147 files, 14.1 MB. Built by `32_build_release.py`.
 
 ## Left out on purpose
 
@@ -57,17 +57,21 @@
 | 23_counterfactual.py | 11632 | 468b791178f9cca5... |
 | 24_episodes_time.py | 9241 | 22dce3be05b40f7c... |
 | 25_fig7_model.py | 4154 | 5a510697a44b2be7... |
-| 26_fig9_panels.py | 6290 | c866c4c0e1a763ee... |
+| 26_fig9_panels.py | 6370 | e78f6c79b180007a... |
 | 27_fig8_trajectories.py | 6052 | a1615575e1ef8139... |
-| 28_geometry_figs.py | 10720 | 21acc9dea8466097... |
-| 29_appendix_figA1.py | 6760 | 15db2f8758e941ef... |
+| 28_geometry_figs.py | 10758 | 2dae3a851acd42ca... |
+| 29_appendix_figA1.py | 6794 | fba67daf672e151b... |
 | 30_data_figs.py | 7949 | e15eed8b204d62f8... |
 | 31_check_figure_refs.py | 5650 | 1a1ec73d376b1bd7... |
-| 32_build_release.py | 9732 | 0461a3ca9abec2bc... |
+| 32_build_release.py | 9821 | abd666270daa977f... |
 | 37_check_phase_term.py | 1903 | 1db686bd4a833544... |
 | 38_threshold_sensitivity.py | 2008 | dd52ab453b64748b... |
+| 39_monitoring_checks.py | 4990 | 07e07a3f19f483f2... |
+| 41_oneweb_fetch.py | 2231 | d4d995586aaf5d5e... |
+| 42_oneweb_analysis.py | 20267 | 3000fbb21a9b1fbe... |
+| 43_review_checks.py | 10204 | 18f8b4a3c07c036b... |
 | BANDWIDTH_CHECK.md | 2429 | 8eaead0cca5c59d1... |
-| CITATION.cff | 980 | 0aacec2915051dd3... |
+| CITATION.cff | 1046 | 5e5b375584a3f471... |
 | common.py | 4024 | 4595a8cdc1e5723e... |
 | COUNTERFACTUAL.md | 3074 | 333a9d110931150a... |
 | DATA_CLAIMS.md | 3702 | 95a1817ad14cea5c... |
@@ -82,6 +86,9 @@
 | LICENSE-DATA.md | 1256 | 399ee73c39750033... |
 | LOCKED_CLAIMS.md | 16358 | cf27ccbde14becc7... |
 | MARGIN_TABLE.md | 2161 | 090f52f5f1793169... |
+| MONITORING_CHECKS.md | 1453 | 79637152eb34db2c... |
+| omml_tex.py | 4027 | f59b77ddc23b9c8f... |
+| ONEWEB_COMPARISON.md | 5349 | d45b83dcb670cc8e... |
 | out/arrival_sensitivity.csv | 25576 | 0ef698810e1c07d7... |
 | out/cadence.csv | 242 | 46322efc6adeb10b... |
 | out/coherence_scan.csv | 10580 | f8724d4a42b240ab... |
@@ -95,23 +102,28 @@
 | out/episodes_dailyA.csv | 23990 | d2cd381dcd89bb93... |
 | out/fig10_counterfactual.png | 191206 | 17b01eb2de3fa94d... |
 | out/fig11_episodes_timeline.png | 94149 | 0c170e1a1ab1d91d... |
+| out/fig12_oneweb_comparison.png | 138431 | 22f0720ff28a60e0... |
 | out/fig1_buildout.png | 86675 | 7a7237edfdc990f0... |
 | out/fig2_altitude_states.png | 277533 | 44d441e028c2de00... |
 | out/fig3_residuals.png | 139384 | 80a8859ba6b8bbae... |
-| out/fig4_geometry.png | 223300 | da11662a0a6d0c68... |
+| out/fig4_geometry.png | 216088 | da5613bf63883d8e... |
 | out/fig5_slot_grid.png | 173127 | 3586aa17deea5cb2... |
 | out/fig6_grid_offset.png | 85534 | 8b377c4f13c2f88a... |
 | out/fig7_model_vs_sgp4.png | 146741 | 8abded5d346e9900... |
 | out/fig8_phase_trajectories.png | 166404 | b3fddc59092ca0c7... |
 | out/fig8_picks.csv | 192 | cc383c2b98ea425f... |
-| out/fig9_concentration.png | 226199 | 28905f489c632796... |
-| out/figA1_appendix_projection.png | 283421 | e5a9e78d7078f1fa... |
+| out/fig9_concentration.png | 225474 | 7642a5019802a865... |
+| out/figA1_appendix_projection.png | 272034 | 897e44b7654ce0a7... |
 | out/final_pair_table.csv | 6445 | af6f220514695f56... |
 | out/final_planes.csv | 2316 | d5ae89d79173ba34... |
 | out/geometry_snapshot_offsets.csv | 34518 | ac0e5ed3e07aae1b... |
 | out/geometry_snapshots.csv | 1455 | f1c04f01baf0dd0c... |
 | out/ideal_vs_observed_pairs.csv | 842289 | 4307ddea5573e7aa... |
 | out/model_vs_sgp4_pairs.csv | 19690 | dab005e00d1a056c... |
+| out/oneweb_comparison.csv | 1015 | 5f79c713ef38fd65... |
+| out/oneweb_per_dr.csv | 485 | b622c7826de2c3ca... |
+| out/oneweb_planes.csv | 2003 | 1fd3ab70fd2bf92a... |
+| out/oneweb_residuals.csv | 510 | e3529ad19444512b... |
 | out/per_angle_all.csv | 494 | 727618dc75166076... |
 | out/per_angle_all_daily.csv | 512 | 237bad432a4daaf3... |
 | out/per_angle_all_dailyA.csv | 504 | eda7070aab62a310... |
@@ -159,8 +171,9 @@
 | out/threshold_sensitivity.csv | 611 | 466a80da333ed9d0... |
 | PHASE_CLAIMS.md | 6772 | 8a79ac0660ecc7f2... |
 | PHASE_SWITCH.md | 1722 | 1fb47f03ce9437ab... |
-| QUERY_SPEC.md | 4323 | ff41a6d700e23b59... |
-| README.md | 7868 | 09908e7077889c16... |
+| QUERY_SPEC.md | 4987 | dde281cf6c773c3f... |
+| README.md | 8509 | 1e22ee590b35c76b... |
 | requirements.txt | 219 | 57841815afc04afd... |
+| REVIEW_CHECKS.md | 3174 | 0eeee65e5db16799... |
 | RISE_TEST.md | 8916 | 20dbf35f21359c4c... |
 | SIGNED_DEVIATION.md | 2578 | 41ecddb6eb6e00a2... |

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or these derived tables, please cite the paper and this repository."
-title: "Analysis code and derived tables for: Phase errors and close-approach exposure in the Qianfan constellation"
+title: "Analysis code and derived tables for: Phase locking or altitude separation: internal close approaches in the Qianfan and OneWeb constellations from public orbital data"
 type: software
-version: "1.0"
-date-released: "2026-10-16"
+version: "1.1"
+date-released: "2026-12-03"
 authors:
   - family-names: "Sajid"
     given-names: "Shahood"
@@ -15,7 +15,7 @@ repository-code: "https://github.com/Shahood046/qianfan-close-approach-exposure"
 license: MIT
 preferred-citation:
   type: article
-  title: "Phase errors and close-approach exposure in the Qianfan constellation: an empirical reconstruction from public orbital data"
+  title: "Phase locking or altitude separation: internal close approaches in the Qianfan and OneWeb constellations from public orbital data"
   authors:
     - family-names: "Sajid"
       given-names: "Shahood"

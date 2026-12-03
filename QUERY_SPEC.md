@@ -53,3 +53,12 @@ paper are between Qianfan satellites only, and the outputs of those pilot screen
 
 Space-Track can prune or supersede old element sets, and Qianfan launches continue, so a later query will contain more objects and epochs. The record of the paper
 ends at 2026-09-24; the analysis scripts use the daily windows 2025-03-13 to 2026-09-22 (Section 3.4).
+
+## Comparison constellation: OneWeb (`41_oneweb_fetch.py`)
+
+- Payload list: `class/satcat/SATNAME/~~ONEWEB/OBJECT_TYPE/PAYLOAD/orderby/NORAD_CAT_ID asc/format/json`; objects whose `DECAY` date is before 2026-01-01 are dropped.
+- History: the same `gp_history` request and predicates as Step 2, in batches of 10, with the epoch range `EPOCH/2026-01-01--2026-09-26` added.
+- Deduplication and derived fields as in Step 3.
+
+Result (query of 2026-12-03, checked): 656 ONEWEB payloads in the catalogue, 654 not decayed before 2026-01-01, 552,669 element sets after deduplication.
+The analysis (`42_oneweb_analysis.py`) uses the daily windows 2026-04-01 to 2026-09-22.
